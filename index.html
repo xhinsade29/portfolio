@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kristine Lopez - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles/navigation.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Include Navigation Component -->
+    <div id="navigation-container"></div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Hi, I'm <span class="highlight">Kristine Lopez</span></h1>
+                <p class="hero-subtitle">Full Stack Developer & Designer</p>
+                <p class="hero-description">
+                    I create beautiful, functional, and user-centered digital experiences. 
+                    Passionate about clean code and innovative solutions.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-image">
+                    <img src="assets/images/kristine-lopez-photo.jpg" alt="Kristine Lopez - Professional Headshot" class="profile-photo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Component Containers -->
+    <div id="about-container"></div>
+    <div id="skills-container"></div>
+    <div id="projects-container"></div>
+    <div id="contact-container"></div>
+    <div id="footer-container"></div>
+
+    <script src="scripts/navigation.js"></script>
+    <script src="scripts/component-loader.js"></script>
+    <script src="script.js"></script>
+    <script>
+        // Load navigation component
+        document.addEventListener('DOMContentLoaded', function() {
+            fetch('navigation.html')
+                .then(response => response.text())
+                .then(html => {
+                    document.getElementById('navigation-container').innerHTML = html;
+                    // Re-initialize navigation after loading
+                    if (window.portfolioNavigation) {
+                        window.portfolioNavigation.init();
+                    }
+                })
+                .catch(error => {
+                    console.error('Error loading navigation:', error);
+                    // Fallback navigation
+                    document.getElementById('navigation-container').innerHTML = `
+                        <nav class="navbar">
+                            <div class="nav-container">
+                                <div class="nav-logo">
+                                    <a href="#home">Kristine Lopez</a>
+                                </div>
+                                <ul class="nav-menu">
+                                    <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                                    <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                                    <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                                </ul>
+                                <div class="hamburger">
+                                    <span class="bar"></span>
+                                    <span class="bar"></span>
+                                    <span class="bar"></span>
+                                </div>
+                            </div>
+                        </nav>
+                    `;
+                });
+        });
+    </script>
+</body>
+</html> 

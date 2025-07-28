@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Platform - Project Details | Kristine Lopez</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../styles/navigation.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .project-detail-header {
+            background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+            color: white;
+            padding: 4rem 0 2rem;
+            text-align: center;
+        }
+        
+        .project-detail-title {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+        
+        .project-detail-subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 2rem;
+        }
+        
+        .back-to-portfolio {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            padding: 12px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 500;
+            z-index: 1001;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+        
+        .back-to-portfolio:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateY(-2px);
+        }
+        
+        .project-overview {
+            background: #f8fafc;
+            padding: 4rem 0;
+        }
+        
+        .project-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 4rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .project-description {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #4b5563;
+        }
+        
+        .project-info-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            height: fit-content;
+        }
+        
+        .project-info-item {
+            margin-bottom: 1.5rem;
+        }
+        
+        .project-info-label {
+            font-weight: 600;
+            color: #1f2937;
+            margin-bottom: 0.5rem;
+        }
+        
+        .project-info-value {
+            color: #6b7280;
+        }
+        
+        .project-tech-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+        
+        .project-tech-tag {
+            background: #e5e7eb;
+            color: #374151;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+        
+        .project-features {
+            padding: 4rem 0;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .feature-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .feature-icon {
+            font-size: 3rem;
+            color: #8b5cf6;
+            margin-bottom: 1rem;
+        }
+        
+        .feature-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: #1f2937;
+        }
+        
+        .feature-description {
+            color: #6b7280;
+            line-height: 1.6;
+        }
+        
+        .project-screenshots {
+            background: #f8fafc;
+            padding: 4rem 0;
+        }
+        
+        .screenshots-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .screenshot-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+        
+        .screenshot-placeholder {
+            height: 250px;
+            background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2rem;
+        }
+        
+        .screenshot-caption {
+            padding: 1.5rem;
+            text-align: center;
+        }
+        
+        .screenshot-title {
+            font-weight: 600;
+            color: #1f2937;
+            margin-bottom: 0.5rem;
+        }
+        
+        .screenshot-description {
+            color: #6b7280;
+            font-size: 0.9rem;
+        }
+        
+        .project-links-section {
+            padding: 4rem 0;
+            text-align: center;
+        }
+        
+        .project-links-grid {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .project-link-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            min-width: 200px;
+            justify-content: center;
+        }
+        
+        .project-link-btn.primary {
+            background: #8b5cf6;
+            color: white;
+        }
+        
+        .project-link-btn.primary:hover {
+            background: #7c3aed;
+            transform: translateY(-2px);
+        }
+        
+        .project-link-btn.secondary {
+            background: #f3f4f6;
+            color: #374151;
+            border: 2px solid #e5e7eb;
+        }
+        
+        .project-link-btn.secondary:hover {
+            background: #e5e7eb;
+            transform: translateY(-2px);
+        }
+        
+        @media (max-width: 768px) {
+            .project-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .project-detail-title {
+                font-size: 2rem;
+            }
+            
+            .back-to-portfolio {
+                position: relative;
+                top: auto;
+                left: auto;
+                display: inline-block;
+                margin-bottom: 2rem;
+            }
+            
+            .project-links-grid {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a href="../index.html" class="back-to-portfolio">
+        <i class="fas fa-arrow-left"></i> Back to Portfolio
+    </a>
+
+    <!-- Project Detail Header -->
+    <header class="project-detail-header">
+        <div class="container">
+            <h1 class="project-detail-title">E-Commerce Platform</h1>
+            <p class="project-detail-subtitle">A full-featured e-commerce website with product catalog and secure payment processing</p>
+        </div>
+    </header>
+
+    <!-- Project Overview -->
+    <section class="project-overview">
+        <div class="container">
+            <div class="project-grid">
+                <div class="project-description">
+                    <h2>About This Project</h2>
+                    <p>
+                        The E-Commerce Platform is a comprehensive web application designed to provide a complete online shopping experience. This project demonstrates full-stack development skills with both frontend and backend implementation.
+                    </p>
+                    <p>
+                        The platform features a product catalog, shopping cart functionality, user authentication, and secure payment processing. Built with PHP and MySQL for the backend, it provides a robust and scalable solution for online retail businesses.
+                    </p>
+                    <p>
+                        The application includes modern responsive design using Bootstrap, ensuring optimal user experience across all devices. The project showcases skills in database design, user authentication, payment integration, and e-commerce best practices.
+                    </p>
+                </div>
+                <div class="project-info-card">
+                    <div class="project-info-item">
+                        <div class="project-info-label">Project Type</div>
+                        <div class="project-info-value">Full-Stack Web Application</div>
+                    </div>
+                    <div class="project-info-item">
+                        <div class="project-info-label">Duration</div>
+                        <div class="project-info-value">6 months</div>
+                    </div>
+                    <div class="project-info-item">
+                        <div class="project-info-label">Role</div>
+                        <div class="project-info-value">Full Stack Developer</div>
+                    </div>
+                    <div class="project-info-item">
+                        <div class="project-info-label">Technologies Used</div>
+                        <div class="project-tech-list">
+                            <span class="project-tech-tag">HTML5</span>
+                            <span class="project-tech-tag">CSS3</span>
+                            <span class="project-tech-tag">JavaScript</span>
+                            <span class="project-tech-tag">PHP</span>
+                            <span class="project-tech-tag">MySQL</span>
+                            <span class="project-tech-tag">Bootstrap</span>
+                        </div>
+                    </div>
+                    <div class="project-info-item">
+                        <div class="project-info-label">Live Demo</div>
+                        <div class="project-info-value">
+                            <span style="color: #6b7280;">Coming Soon</span>
+                        </div>
+                    </div>
+                    <div class="project-info-item">
+                        <div class="project-info-label">Source Code</div>
+                        <div class="project-info-value">
+                            <a href="https://github.com/xhinsade/E-COMMERCE.git" target="_blank" style="color: #8b5cf6; text-decoration: none;">
+                                View on GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Features -->
+    <section class="project-features">
+        <div class="container">
+            <h2 class="section-title">Key Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3 class="feature-title">Product Catalog</h3>
+                    <p class="feature-description">
+                        Comprehensive product catalog with categories, search functionality, and detailed product information.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-cart-plus"></i>
+                    </div>
+                    <h3 class="feature-title">Shopping Cart</h3>
+                    <p class="feature-description">
+                        Full shopping cart functionality with add/remove items, quantity updates, and price calculations.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <h3 class="feature-title">User Authentication</h3>
+                    <p class="feature-description">
+                        Secure user registration and login system with password encryption and session management.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <h3 class="feature-title">Payment Processing</h3>
+                    <p class="feature-description">
+                        Secure payment processing with multiple payment options and transaction management.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 class="feature-title">Responsive Design</h3>
+                    <p class="feature-description">
+                        Fully responsive design that provides an optimal shopping experience across all devices.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3 class="feature-title">Database Management</h3>
+                    <p class="feature-description">
+                        Robust database design with product management, order tracking, and user data storage.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Screenshots -->
+    <section class="project-screenshots">
+        <div class="container">
+            <h2 class="section-title">Project Screenshots</h2>
+            <div class="screenshots-grid">
+                <div class="screenshot-card">
+                    <div class="screenshot-placeholder">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <div class="screenshot-caption">
+                        <h3 class="screenshot-title">Homepage</h3>
+                        <p class="screenshot-description">Main landing page with featured products and categories</p>
+                    </div>
+                </div>
+                <div class="screenshot-card">
+                    <div class="screenshot-placeholder">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <div class="screenshot-caption">
+                        <h3 class="screenshot-title">Product Catalog</h3>
+                        <p class="screenshot-description">Product listing with search and filter functionality</p>
+                    </div>
+                </div>
+                <div class="screenshot-card">
+                    <div class="screenshot-placeholder">
+                        <i class="fas fa-cart-plus"></i>
+                    </div>
+                    <div class="screenshot-caption">
+                        <h3 class="screenshot-title">Shopping Cart</h3>
+                        <p class="screenshot-description">Cart management with quantity controls and checkout</p>
+                    </div>
+                </div>
+                <div class="screenshot-card">
+                    <div class="screenshot-placeholder">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <div class="screenshot-caption">
+                        <h3 class="screenshot-title">Mobile Experience</h3>
+                        <p class="screenshot-description">Responsive design optimized for mobile shopping</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Links -->
+    <section class="project-links-section">
+        <div class="container">
+            <h2 class="section-title">Explore the Project</h2>
+            <div class="project-links-grid">
+                <a href="#" class="project-link-btn primary" onclick="alert('Live demo coming soon!')">
+                    <i class="fas fa-external-link-alt"></i>
+                    View Live Demo
+                </a>
+                <a href="https://github.com/xhinsade/E-COMMERCE.git" class="project-link-btn secondary" target="_blank">
+                    <i class="fab fa-github"></i>
+                    View Source Code
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Kristine Lopez. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html> 

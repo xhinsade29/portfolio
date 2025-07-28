@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine's Day Letter Invitation - Project Details | Kristine Lopez</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../styles/navigation.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .project-detail-header {
+            background: linear-gradient(135deg, #ec4899 0%, #be185d 100%);
+            color: white;
+            padding: 4rem 0 2rem;
+            text-align: center;
+        }
+        
+        .project-detail-title {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+        
+        .project-detail-subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 2rem;
+        }
+        
+        .back-to-portfolio {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            padding: 12px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 500;
+            z-index: 1001;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+        
+        .back-to-portfolio:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateY(-2px);
+        }
+        
+        .project-content-section {
+            padding: 4rem 0;
+        }
+        
+        .project-overview {
+            background: #f8fafc;
+            padding: 4rem 0;
+        }
+        
+        .project-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 4rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .project-description {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #4b5563;
+        }
+        
+        .project-info-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            height: fit-content;
+        }
+        
+        .project-info-item {
+            margin-bottom: 1.5rem;
+        }
+        
+        .project-info-label {
+            font-weight: 600;
+            color: #1f2937;
+            margin-bottom: 0.5rem;
+        }
+        
+        .project-info-value {
+            color: #6b7280;
+        }
+        
+        .project-tech-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+        
+        .project-tech-tag {
+            background: #e5e7eb;
+            color: #374151;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+        
+        .project-features {
+            padding: 4rem 0;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .feature-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .feature-icon {
+            font-size: 3rem;
+            color: #ec4899;
+            margin-bottom: 1rem;
+        }
+        
+        .feature-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: #1f2937;
+        }
+        
+        .feature-description {
+            color: #6b7280;
+            line-height: 1.6;
+        }
+        
+        .project-screenshots {
+            background: #f8fafc;
+            padding: 4rem 0;
+        }
+        
+        .screenshots-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .screenshot-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+        
+        .screenshot-placeholder {
+            height: 250px;
+            background: linear-gradient(135deg, #ec4899 0%, #be185d 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2rem;
+        }
+        
+        .screenshot-caption {
+            padding: 1.5rem;
+            text-align: center;
+        }
+        
+        .screenshot-title {
+            font-weight: 600;
+            color: #1f2937;
+            margin-bottom: 0.5rem;
+        }
+        
+        .screenshot-description {
+            color: #6b7280;
+            font-size: 0.9rem;
+        }
+        
+        .project-links-section {
+            padding: 4rem 0;
+            text-align: center;
+        }
+        
+        .project-links-grid {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .project-link-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            min-width: 200px;
+            justify-content: center;
+        }
+        
+        .project-link-btn.primary {
+            background: #ec4899;
+            color: white;
+        }
+        
+        .project-link-btn.primary:hover {
+            background: #be185d;
+            transform: translateY(-2px);
+        }
+        
+        .project-link-btn.secondary {
+            background: #f3f4f6;
+            color: #374151;
+            border: 2px solid #e5e7eb;
+        }
+        
+        .project-link-btn.secondary:hover {
+            background: #e5e7eb;
+            transform: translateY(-2px);
+        }
+        
+        @media (max-width: 768px) {
+            .project-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .project-detail-title {
+                font-size: 2rem;
+            }
+            
+            .back-to-portfolio {
+                position: relative;
+                top: auto;
+                left: auto;
+                display: inline-block;
+                margin-bottom: 2rem;
+            }
+            
+            .project-links-grid {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a href="../index.html" class="back-to-portfolio">
+        <i class="fas fa-arrow-left"></i> Back to Portfolio
+    </a>
+
+    <!-- Project Detail Header -->
+    <header class="project-detail-header">
+        <div class="container">
+            <h1 class="project-detail-title">Valentine's Day Letter Invitation</h1>
+            <p class="project-detail-subtitle">An interactive Valentine's Day invitation with animated envelope opening and map integration</p>
+        </div>
+    </header>
+
+    <!-- Project Overview -->
+    <section class="project-overview">
+        <div class="container">
+            <div class="project-grid">
+                <div class="project-description">
+                    <h2>About This Project</h2>
+                    <p>
+                        The Valentine's Day Letter Invitation is a unique and interactive web application that creates a memorable experience for special occasions. This project combines modern web technologies with creative design to deliver a personalized invitation experience.
+                    </p>
+                    <p>
+                        The application features an animated envelope opening sequence that reveals a heartfelt message, integrated map functionality for date locations, and EmailJS integration for automated confirmations. The interactive elements create an engaging and emotional connection with users.
+                    </p>
+                    <p>
+                        Built with a focus on user experience, the application includes smooth animations powered by GSAP, interactive map features using Leaflet.js, and automated email functionality through EmailJS. The design is fully responsive and optimized for all devices.
+                    </p>
+                </div>
+                <div class="project-info-card">
+                    <div class="project-info-item">
+                        <div class="project-info-label">Project Type</div>
+                        <div class="project-info-value">Interactive Web Application</div>
+                    </div>
+                    <div class="project-info-item">
+                        <div class="project-info-label">Duration</div>
+                        <div class="project-info-value">2 months</div>
+                    </div>
+                    <div class="project-info-item">
+                        <div class="project-info-label">Role</div>
+                        <div class="project-info-value">Full Stack Developer</div>
+                    </div>
+                    <div class="project-info-item">
+                        <div class="project-info-label">Technologies Used</div>
+                        <div class="project-tech-list">
+                            <span class="project-tech-tag">HTML5</span>
+                            <span class="project-tech-tag">CSS3</span>
+                            <span class="project-tech-tag">JavaScript</span>
+                            <span class="project-tech-tag">GSAP</span>
+                            <span class="project-tech-tag">Leaflet.js</span>
+                            <span class="project-tech-tag">EmailJS</span>
+                        </div>
+                    </div>
+                    <div class="project-info-item">
+                        <div class="project-info-label">Live Demo</div>
+                        <div class="project-info-value">
+                            <a href="https://xhinsade29.github.io/Valentine-s-Day-Letter-Invitation/" target="_blank" style="color: #ec4899; text-decoration: none;">
+                                View Live Demo
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info-item">
+                        <div class="project-info-label">Source Code</div>
+                        <div class="project-info-value">
+                            <a href="https://github.com/xhinsade29/Valentine-s-Day-Letter-Invitation.git" target="_blank" style="color: #ec4899; text-decoration: none;">
+                                View on GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Features -->
+    <section class="project-features">
+        <div class="container">
+            <h2 class="section-title">Key Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-envelope-open"></i>
+                    </div>
+                    <h3 class="feature-title">Animated Envelope Opening</h3>
+                    <p class="feature-description">
+                        Interactive envelope animation that reveals the invitation message with smooth GSAP animations and engaging visual effects.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <h3 class="feature-title">Map Integration</h3>
+                    <p class="feature-description">
+                        Interactive map using Leaflet.js to display date locations and provide directions, enhancing the invitation experience.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3 class="feature-title">EmailJS Integration</h3>
+                    <p class="feature-description">
+                        Automated email confirmations and responses using EmailJS, making it easy for recipients to RSVP and communicate.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3 class="feature-title">Personalized Messages</h3>
+                    <p class="feature-description">
+                        Customizable content and personalized messages that can be tailored for different occasions and recipients.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 class="feature-title">Responsive Design</h3>
+                    <p class="feature-description">
+                        Fully responsive design that provides an optimal experience across desktop, tablet, and mobile devices.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-magic"></i>
+                    </div>
+                    <h3 class="feature-title">Smooth Animations</h3>
+                    <p class="feature-description">
+                        Beautiful animations and transitions powered by GSAP that create an engaging and memorable user experience.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Screenshots -->
+    <section class="project-screenshots">
+        <div class="container">
+            <h2 class="section-title">Project Screenshots</h2>
+            <div class="screenshots-grid">
+                <div class="screenshot-card">
+                    <div class="screenshot-placeholder">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="screenshot-caption">
+                        <h3 class="screenshot-title">Initial Envelope</h3>
+                        <p class="screenshot-description">The starting screen with an animated envelope waiting to be opened</p>
+                    </div>
+                </div>
+                <div class="screenshot-card">
+                    <div class="screenshot-placeholder">
+                        <i class="fas fa-envelope-open"></i>
+                    </div>
+                    <div class="screenshot-caption">
+                        <h3 class="screenshot-title">Envelope Opening</h3>
+                        <p class="screenshot-description">Interactive envelope opening animation with GSAP effects</p>
+                    </div>
+                </div>
+                <div class="screenshot-card">
+                    <div class="screenshot-placeholder">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <div class="screenshot-caption">
+                        <h3 class="screenshot-title">Map Integration</h3>
+                        <p class="screenshot-description">Interactive map showing date location with Leaflet.js</p>
+                    </div>
+                </div>
+                <div class="screenshot-card">
+                    <div class="screenshot-placeholder">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <div class="screenshot-caption">
+                        <h3 class="screenshot-title">Mobile Experience</h3>
+                        <p class="screenshot-description">Responsive design optimized for mobile devices</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Links -->
+    <section class="project-links-section">
+        <div class="container">
+            <h2 class="section-title">Explore the Project</h2>
+            <div class="project-links-grid">
+                <a href="https://xhinsade29.github.io/Valentine-s-Day-Letter-Invitation/" class="project-link-btn primary" target="_blank">
+                    <i class="fas fa-external-link-alt"></i>
+                    View Live Demo
+                </a>
+                <a href="https://github.com/xhinsade29/Valentine-s-Day-Letter-Invitation.git" class="project-link-btn secondary" target="_blank">
+                    <i class="fab fa-github"></i>
+                    View Source Code
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Kristine Lopez. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html> 
