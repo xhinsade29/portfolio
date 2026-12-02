@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <radialGradient id="bgst" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#380c17"/>
+      <stop offset="60%" stop-color="#13070a"/>
+      <stop offset="100%" stop-color="#090506"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bgst)"/>
+  <!-- Open Storybook Pages & Celestial Sparkle Arcs -->
+  <path d="M400 135 C340 105, 220 110, 170 138 V332 C220 305, 340 302, 400 335 C460 302, 580 305, 630 332 V138 C580 110, 460 105, 400 135 Z" fill="rgba(22,10,13,0.8)" stroke="#f2e2c4" stroke-width="1.5"/>
+  <line x1="400" y1="135" x2="400" y2="335" stroke="rgba(242,226,196,0.5)" stroke-width="1.2"/>
+  <path d="M225 182 Q295 162 355 182 M225 222 Q295 202 355 222 M445 182 Q505 162 575 182 M445 222 Q505 202 575 222" stroke="rgba(242,226,196,0.35)" stroke-width="1.1"/>
+  <!-- Rising Celestial Orbits -->
+  <path d="M280 110 Q400 35 520 110" stroke="rgba(242,226,196,0.45)" stroke-width="1.1" stroke-dasharray="4 4"/>
+  <polygon points="400,58 405,70 417,75 405,80 400,92 395,80 383,75 395,70" fill="#faf0dc"/>
+  <circle cx="315" cy="95" r="3" fill="#f2e2c4"/>
+  <circle cx="485" cy="95" r="3" fill="#f2e2c4"/>
+</svg>

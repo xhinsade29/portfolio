@@ -3,87 +3,930 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kristine Lopez - Portfolio</title>
+    <title>Kristine L. Lopez — Developer, QA Tester, Data Analyst &amp; UI Designer</title>
+    <meta name="description" content="Dark editorial portfolio of Kristine L. Lopez — Frontend Developer, QA Tester, Data Analyst, and UI Designer at Northern Bukidnon State College.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Kristine L. Lopez — Developer, QA Tester, Data Analyst &amp; UI Designer">
+    <meta property="og:description" content="Building responsive web and mobile interfaces, testing IoT and web systems, and analyzing operational and sensor data.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;0,6..96,700;1,6..96,400;1,6..96,500&family=Inter:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="styles/navigation.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
-    <!-- Include Navigation Component -->
-    <div id="navigation-container"></div>
+    <a href="#main-content" class="skip-link">Skip to content</a>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-container">
-            <div class="hero-content">
-                <h1 class="hero-title">Hi, I'm <span class="highlight">Kristine Lopez</span></h1>
-                <p class="hero-subtitle">Full Stack Developer & Designer</p>
-                <p class="hero-description">
-                    I create beautiful, functional, and user-centered digital experiences. 
-                    Passionate about clean code and innovative solutions.
-                </p>
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">View My Work</a>
-                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
-                </div>
-            </div>
-            <div class="hero-image">
-                <div class="profile-image">
-                    <img src="assets/images/kristine-lopez-photo.jpg" alt="Kristine Lopez - Professional Headshot" class="profile-photo">
-                </div>
+    <!-- Navigation -->
+    <header class="site-header">
+        <div class="container nav-inner">
+            <a href="#top" class="brand" aria-label="Kristine L. Lopez Home">
+                <span class="brand-monogram" aria-hidden="true">KL</span>
+                <span class="brand-name">Kristine L. Lopez</span>
+            </a>
+
+            <nav aria-label="Primary navigation">
+                <ul id="nav-list" class="nav-list">
+                    <li><a href="#disciplines" class="nav-link">Disciplines</a></li>
+                    <li><a href="#projects" class="nav-link">Selected Works</a></li>
+                    <li><a href="#process" class="nav-link">Process</a></li>
+                    <li><a href="#testimonials" class="nav-link">Endorsements</a></li>
+                    <li><a href="#credentials" class="nav-link">Credentials</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#contact" class="pill-btn pill-btn-primary nav-cta">
+                    <span class="star-icon" aria-hidden="true">✦</span>
+                    <span>Inquire</span>
+                </a>
+                <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-list">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="3" y1="7" x2="21" y2="7"></line>
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="17" x2="21" y2="17"></line>
+                    </svg>
+                </button>
             </div>
         </div>
-    </section>
+    </header>
 
-    <!-- Component Containers -->
-    <div id="about-container"></div>
-    <div id="skills-container"></div>
-    <div id="projects-container"></div>
-    <div id="contact-container"></div>
-    <div id="footer-container"></div>
+    <main id="main-content">
+        <!-- Editorial Hero -->
+        <section id="top" class="hero">
+            <div class="container">
+                <div class="hero-topbar">
+                    <span class="label-uc">Bukidnon, Philippines · BSIT (2023 – Present)</span>
+                    <span class="label-uc">Developer · QA Tester · Data Analyst · UI Design</span>
+                </div>
 
-    <script src="scripts/navigation.js"></script>
-    <script src="scripts/component-loader.js"></script>
-    <script src="script.js"></script>
-    <script>
-        // Load navigation component
-        document.addEventListener('DOMContentLoaded', function() {
-            fetch('navigation.html')
-                .then(response => response.text())
-                .then(html => {
-                    document.getElementById('navigation-container').innerHTML = html;
-                    // Re-initialize navigation after loading
-                    if (window.portfolioNavigation) {
-                        window.portfolioNavigation.init();
-                    }
-                })
-                .catch(error => {
-                    console.error('Error loading navigation:', error);
-                    // Fallback navigation
-                    document.getElementById('navigation-container').innerHTML = `
-                        <nav class="navbar">
-                            <div class="nav-container">
-                                <div class="nav-logo">
-                                    <a href="#home">Kristine Lopez</a>
+                <div class="hero-stage">
+                    <span class="script-accent hero-script-kicker">Portfolio of</span>
+
+                    <h1 class="hero-display">
+                        <span class="hero-display-line">Kristine</span>
+                        <span class="hero-display-line italic">Lopez</span>
+                    </h1>
+
+                    <div class="hero-portrait-overlap">
+                        <div class="portrait-cutout-frame">
+                            <img src="assets/images/kristine-lopez-burgundy.jpg" alt="Portrait of Kristine L. Lopez" loading="eager">
+                        </div>
+                        <div class="portrait-caption-badge">
+                            <span aria-hidden="true">✦</span>
+                            <span>Northern Bukidnon State College</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-bottom">
+                        <p class="hero-summary">
+                            BSIT student crafting responsive web and mobile interfaces, testing full-stack and IoT integrations, and analyzing operational and environmental telemetry across transit, agriculture, hospitality, and e-commerce systems.
+                        </p>
+
+                        <div class="hero-ctas">
+                            <a href="#projects" class="pill-btn pill-btn-primary">
+                                <span class="star-icon" aria-hidden="true">✦</span>
+                                <span>Explore Selected Works</span>
+                            </a>
+                            <a href="#contact" class="pill-btn pill-btn-outline">
+                                <span class="star-icon" aria-hidden="true">✦</span>
+                                <span>Contact &amp; Resumes</span>
+                            </a>
+                            <a href="portfolio-viewer.html" class="pill-btn pill-btn-burgundy">
+                                <span class="star-icon" aria-hidden="true">✦</span>
+                                <span>Project Showcase</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 1px Hairline-Bordered Bento Grid: Four Disciplines -->
+        <section id="disciplines" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="label-uc">01 / Four Core Tracks</span>
+                    <div class="section-heading-row">
+                        <h2 class="section-title">Disciplines</h2>
+                        <span class="script-accent section-script">Crafted with precision</span>
+                    </div>
+                    <p class="section-lead">Dedicated proof points across engineering, quality assurance, data analysis, and interface design—grounded strictly in delivered project experience.</p>
+                </div>
+
+                <div class="bento-grid bento-grid-3">
+                    <!-- Cell 1: Frontend & Full Stack Developer (Span 2) -->
+                    <article class="bento-cell bento-cell-burgundy bento-span-2">
+                        <div class="bento-top">
+                            <span class="label-uc">Track 01 · Development</span>
+                            <span class="label-uc">Frontend / Junior Web Dev</span>
+                        </div>
+                        <div class="bento-media">
+                            <img src="assets/images/discipline-dev.jpg" alt="Minimalist dark luxury architectural UI wireframe illustration for Frontend and Full-Stack Engineering" loading="lazy">
+                        </div>
+                        <div>
+                            <h3 class="bento-title">Frontend &amp; Full-Stack Engineering</h3>
+                            <p class="bento-body" style="margin-top: 8px;">Turning design mockups into accessible, cross-browser web and mobile components across transportation, agriculture, IoT, hotel reservation, and e-commerce systems.</p>
+                        </div>
+                        <ul class="bento-bullets">
+                            <li><strong>CommutAI (OMANFORTSCO):</strong> Built responsive web and mobile interfaces with OSRM driver navigation, conductor QR ticket scanning, fare validation, and bus tracking.</li>
+                            <li><strong>Sagip-Ani &amp; MFsuites / CwinX:</strong> Implemented farmer-to-processor matching and map views (Supabase, PostGIS, Leaflet) plus PHP/MySQL hotel booking and admin flows.</li>
+                            <li><strong>AquaVision, SedimentSense &amp; BreatheSafe:</strong> Built real-time and simulation monitoring dashboards with alert triggers and historical records.</li>
+                        </ul>
+                        <div class="chip-row">
+                            <span class="chip">React</span>
+                            <span class="chip">Next.js</span>
+                            <span class="chip">TypeScript</span>
+                            <span class="chip">Tailwind CSS</span>
+                            <span class="chip">PHP</span>
+                            <span class="chip">Supabase</span>
+                            <span class="chip">Capacitor</span>
+                        </div>
+                    </article>
+
+                    <!-- Cell 2: QA Tester -->
+                    <article class="bento-cell">
+                        <div class="bento-top">
+                            <span class="label-uc">Track 02 · Quality</span>
+                            <span class="label-uc">QA / Software Tester</span>
+                        </div>
+                        <div class="bento-media">
+                            <img src="assets/images/discipline-qa.jpg" alt="Dark editorial optical inspection rings and calibration pulse illustration for QA and Systems Testing" loading="lazy">
+                        </div>
+                        <div>
+                            <h3 class="bento-title">QA &amp; Systems Testing</h3>
+                            <p class="bento-body" style="margin-top: 8px;">End-to-end functional, regression, and responsive testing across React, TypeScript, PHP, Supabase, and ESP32/Raspberry Pi integrations.</p>
+                        </div>
+                        <ul class="bento-bullets">
+                            <li>Tested QR ticketing, fare validation, GPS tracking, and passenger counts on CommutAI with reproducible defect reports.</li>
+                            <li>Debugged BreatheSafe firmware, MQ-135/DHT11 sensor readings, and device-to-database communication.</li>
+                            <li>Verified cross-device forms, booking flows, and OCR accuracy test scenarios across MFsuites, CwinX, and COR System.</li>
+                        </ul>
+                        <div class="chip-row">
+                            <span class="chip">Manual &amp; Functional QA</span>
+                            <span class="chip">Test Case Design</span>
+                            <span class="chip">Bug Reporting</span>
+                            <span class="chip">Regression &amp; UAT</span>
+                        </div>
+                    </article>
+
+                    <!-- Cell 3: Data Analyst -->
+                    <article class="bento-cell">
+                        <div class="bento-top">
+                            <span class="label-uc">Track 03 · Analytics</span>
+                            <span class="label-uc">Data Analyst</span>
+                        </div>
+                        <div class="bento-media">
+                            <img src="assets/images/discipline-data.jpg" alt="Dark luxury champagne-gold topographic contours and spatial node arcs illustration for Data and Spatial Analysis" loading="lazy">
+                        </div>
+                        <div>
+                            <h3 class="bento-title">Data &amp; Spatial Analysis</h3>
+                            <p class="bento-body" style="margin-top: 8px;">Analyzing operational, simulated hydrological, and IoT sensor streams while documenting end-to-end data pipelines.</p>
+                        </div>
+                        <ul class="bento-bullets">
+                            <li>Analyzed CommutAI fare, ticketing, and passenger-count data for AI-assisted fare irregularity detection.</li>
+                            <li>Evaluated simulated turbidity, flow velocity, and water levels on AquaVision &amp; SedimentSense Buoy.</li>
+                            <li>Structured location queries (PostGIS), transactional records (MySQL), and OCR text extraction (Tesseract.js).</li>
+                        </ul>
+                        <div class="chip-row">
+                            <span class="chip">PostgreSQL</span>
+                            <span class="chip">PostGIS</span>
+                            <span class="chip">MySQL</span>
+                            <span class="chip">Data Validation</span>
+                            <span class="chip">FastAPI</span>
+                        </div>
+                    </article>
+
+                    <!-- Cell 4: Graphic & UI Design (Span 2) -->
+                    <article class="bento-cell bento-span-2">
+                        <div class="bento-top">
+                            <span class="label-uc">Track 04 · Visual Craft</span>
+                            <span class="label-uc">UI / Graphic Design</span>
+                        </div>
+                        <div class="bento-media">
+                            <img src="assets/images/discipline-design.jpg" alt="Dark editorial layered velvet UI cards and golden-ratio Bezier curves illustration for UI and Visual Interface Design" loading="lazy">
+                        </div>
+                        <div>
+                            <h3 class="bento-title">UI &amp; Visual Interface Design</h3>
+                            <p class="bento-body" style="margin-top: 8px;">Designing clean layouts, component hierarchies, and responsive visual workflows verified across submitted project records (dedicated branding/print graphic portfolio pending).</p>
+                        </div>
+                        <ul class="bento-bullets">
+                            <li>Translated Figma mockups into responsive, accessible, cross-browser UI systems using CSS3, Tailwind CSS, and Bootstrap.</li>
+                            <li>Designed workflow and screen architecture for the COR-Based Class Section &amp; Group Chat System.</li>
+                            <li>Built interactive visual storytelling interfaces for children in Animated Storybook and clean hospitality storefronts in MFsuites &amp; CwinX.</li>
+                        </ul>
+                        <div class="chip-row">
+                            <span class="chip">Figma</span>
+                            <span class="chip">UI/UX Design</span>
+                            <span class="chip">Responsive Design</span>
+                            <span class="chip">Cross-Browser UI</span>
+                            <span class="chip">WordPress</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Selected Works Bento Grid -->
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="label-uc">02 / Portfolio Archive</span>
+                    <div class="section-heading-row">
+                        <h2 class="section-title">Selected Works</h2>
+                        <span class="script-accent section-script">Case studies &amp; builds</span>
+                    </div>
+                    <p class="section-lead">Case studies across transportation, environmental monitoring, AgriTech, IoT, academia, hospitality, and networking.</p>
+                </div>
+
+                <div class="bento-grid bento-grid-3">
+                    <!-- CommutAI -->
+                    <article class="bento-cell bento-cell-burgundy bento-span-2 project-card-bento" data-roles="developer qa data design">
+                        <div class="bento-top">
+                            <span class="label-uc">01 · Transit Web &amp; Mobile</span>
+                            <span class="label-uc">Dev · QA · Data</span>
+                        </div>
+                        <div class="bento-media">
+                            <img src="assets/images/project-commutai.svg" alt="Dark editorial transit route map, GPS ping, and QR motif illustration for CommutAI" loading="lazy">
+                        </div>
+                        <h3 class="bento-title">CommutAI (OMANFORTSCO)</h3>
+                        <p class="bento-body">Built responsive web and mobile interfaces for driver OSRM map navigation and conductor QR ticket scanning, tested GPS/fare flows with reproducible bug reports, and analyzed fare &amp; passenger-count data for AI-assisted irregularity detection.</p>
+                        <div class="chip-row">
+                            <span class="chip">React</span>
+                            <span class="chip">TypeScript</span>
+                            <span class="chip">Capacitor</span>
+                            <span class="chip">OSRM</span>
+                            <span class="chip">GPS / GSM</span>
+                        </div>
+                        <div class="project-link-row">
+                            <a href="project-details/commutai.html" class="inline-link"><span>✦</span> Read Case Study &rarr;</a>
+                        </div>
+                    </article>
+
+                    <!-- AquaVision & Smart SedimentSense Buoy -->
+                    <article class="bento-cell project-card-bento" data-roles="developer qa data">
+                        <div class="bento-top">
+                            <span class="label-uc">02 · Watershed Simulation</span>
+                            <span class="label-uc">Dev · QA · Data</span>
+                        </div>
+                        <div class="bento-media">
+                            <img src="assets/images/project-aquavision.svg" alt="Dark luxury river flow contour and buoy telemetry illustration for AquaVision and Smart SedimentSense Buoy" loading="lazy">
+                        </div>
+                        <h3 class="bento-title">AquaVision &amp; Smart SedimentSense Buoy</h3>
+                        <p class="bento-body">Simulation web apps for Mangima Watershed water quality and Tagoloan River flood-risk monitoring, analyzing turbidity, flow velocity, and water levels with disaster-office alert dashboards.</p>
+                        <div class="chip-row">
+                            <span class="chip">JavaScript</span>
+                            <span class="chip">TypeScript</span>
+                            <span class="chip">React</span>
+                        </div>
+                        <div class="project-link-row">
+                            <a href="project-details/aquavision-sedimentsense.html" class="inline-link"><span>✦</span> Read Case Study &rarr;</a>
+                        </div>
+                    </article>
+
+                    <!-- Sagip-Ani -->
+                    <article class="bento-cell project-card-bento" data-roles="developer qa data">
+                        <div class="bento-top">
+                            <span class="label-uc">03 · Geo-AgriTech</span>
+                            <span class="label-uc">Dev · QA · Data</span>
+                        </div>
+                        <div class="bento-media">
+                            <img src="assets/images/project-sagip-ani.svg" alt="Dark luxury botanical linework and spatial coordinate rings illustration for Sagip-Ani" loading="lazy">
+                        </div>
+                        <h3 class="bento-title">Sagip-Ani Waste-to-Worth</h3>
+                        <p class="bento-body">Listing, matching, and interactive map interfaces connecting farmers with processors to exchange agricultural by-products using Supabase, PostgreSQL, PostGIS, and Leaflet.</p>
+                        <div class="chip-row">
+                            <span class="chip">Supabase</span>
+                            <span class="chip">PostGIS</span>
+                            <span class="chip">Leaflet</span>
+                        </div>
+                        <div class="project-link-row">
+                            <a href="project-details/sagip-ani.html" class="inline-link"><span>✦</span> Read Case Study &rarr;</a>
+                        </div>
+                    </article>
+
+                    <!-- BreatheSafe -->
+                    <article class="bento-cell project-card-bento" data-roles="developer qa data">
+                        <div class="bento-top">
+                            <span class="label-uc">04 · IoT Telemetry</span>
+                            <span class="label-uc">Dev · QA · Data</span>
+                        </div>
+                        <div class="bento-media">
+                            <img src="assets/images/project-breathesafe.jpg" alt="Minimalist dark luxury circular IoT air sensor node and champagne airflow ripples illustration for BreatheSafe" loading="lazy">
+                        </div>
+                        <h3 class="bento-title">BreatheSafe Air Quality</h3>
+                        <p class="bento-body">Real-time IoT air quality system with ESP32/Raspberry Pi sensors (MQ-135, DHT11), telemetry dashboards, hazard alert verification, and device-to-database debugging.</p>
+                        <div class="chip-row">
+                            <span class="chip">ESP32</span>
+                            <span class="chip">Raspberry Pi</span>
+                            <span class="chip">MQ-135 / DHT11</span>
+                        </div>
+                        <div class="project-link-row">
+                            <a href="project-details/breathesafe.html" class="inline-link"><span>✦</span> Read Case Study &rarr;</a>
+                        </div>
+                    </article>
+
+                    <!-- COR System -->
+                    <article class="bento-cell project-card-bento" data-roles="developer qa data design">
+                        <div class="bento-top">
+                            <span class="label-uc">05 · Academic OCR</span>
+                            <span class="label-uc">Dev · QA · UI</span>
+                        </div>
+                        <div class="bento-media">
+                            <img src="assets/images/project-cor.svg" alt="Dark editorial document card with optical OCR scan beam illustration for COR-Based Class and Chat System" loading="lazy">
+                        </div>
+                        <h3 class="bento-title">COR-Based Class &amp; Chat System</h3>
+                        <p class="bento-body">Designed OCR workflows extracting subjects, schedules, rooms, and instructors from Certificates of Registration, plus group chat, moderation, and OCR test scenarios.</p>
+                        <div class="chip-row">
+                            <span class="chip">Tesseract.js</span>
+                            <span class="chip">Figma</span>
+                            <span class="chip">React</span>
+                        </div>
+                        <div class="project-link-row">
+                            <a href="project-details/cor-system.html" class="inline-link"><span>✦</span> Read Case Study &rarr;</a>
+                        </div>
+                    </article>
+
+                    <!-- MFsuites & CwinX -->
+                    <article class="bento-cell bento-span-2 project-card-bento" data-roles="developer qa design">
+                        <div class="bento-top">
+                            <span class="label-uc">06 · Hospitality &amp; Booking</span>
+                            <span class="label-uc">Full Stack · QA · UI</span>
+                        </div>
+                        <div class="bento-media">
+                            <img src="assets/images/project-mfsuites.svg" alt="Dark luxury architectural archway and reservation calendar motif for MFsuites Hotel and CwinX" loading="lazy">
+                        </div>
+                        <h3 class="bento-title">MFsuites Hotel &amp; CwinX E-Commerce</h3>
+                        <p class="bento-body">MySQL-backed hotel reservation system with booking, authentication, and admin controls alongside a responsive housekeeping booking site—tested across mobile and desktop viewports.</p>
+                        <div class="chip-row">
+                            <span class="chip">PHP</span>
+                            <span class="chip">MySQL</span>
+                            <span class="chip">Bootstrap</span>
+                            <span class="chip">HTML5 / CSS3</span>
+                        </div>
+                        <div class="project-link-row">
+                            <a href="project-details/mfsuites-cwinx.html" class="inline-link"><span>✦</span> Read Case Study &rarr;</a>
+                        </div>
+                    </article>
+
+                    <!-- Animated Storybook -->
+                    <article class="bento-cell project-card-bento" data-roles="developer design">
+                        <div class="bento-top">
+                            <span class="label-uc">07 · Interactive Media</span>
+                            <span class="label-uc">Dev · UI Design</span>
+                        </div>
+                        <div class="bento-media">
+                            <img src="assets/images/project-storybook.svg" alt="Dark editorial open storybook pages with celestial sparkle arcs illustration for Animated Storybook" loading="lazy">
+                        </div>
+                        <h3 class="bento-title">Animated Storybook</h3>
+                        <p class="bento-body">Responsive, interactive educational storybook for children featuring custom animations and audio-driven reading experiences.</p>
+                        <div class="chip-row">
+                            <span class="chip">Canvas API</span>
+                            <span class="chip">Web Audio API</span>
+                            <span class="chip">CSS3</span>
+                        </div>
+                        <div class="project-link-row">
+                            <a href="project-details/animated-storybook.html" class="inline-link"><span>✦</span> Read Case Study &rarr;</a>
+                        </div>
+                    </article>
+
+                    <!-- BluCarb -->
+                    <article class="bento-cell project-card-bento" data-roles="developer data">
+                        <div class="bento-top">
+                            <span class="label-uc">08 · Climate Concept</span>
+                            <span class="label-uc">Architecture</span>
+                        </div>
+                        <div class="bento-media">
+                            <img src="assets/images/project-blucarb.svg" alt="Dark luxury coastal blue carbon wave and verification orbit illustration for BluCarb" loading="lazy">
+                        </div>
+                        <h3 class="bento-title">BluCarb</h3>
+                        <p class="bento-body">Contributed to an AI-assisted blue carbon monitoring, reporting, and verification (MRV) platform concept.</p>
+                        <div class="chip-row">
+                            <span class="chip">AI-Assisted MRV</span>
+                            <span class="chip">System Architecture</span>
+                        </div>
+                        <div class="project-link-row">
+                            <a href="project-details/blucarb.html" class="inline-link"><span>✦</span> Read Case Study &rarr;</a>
+                        </div>
+                    </article>
+
+                    <!-- NBSC Network Design -->
+                    <article class="bento-cell bento-span-2 project-card-bento" data-roles="qa">
+                        <div class="bento-top">
+                            <span class="label-uc">09 · Infrastructure</span>
+                            <span class="label-uc">Networking</span>
+                        </div>
+                        <div class="bento-media">
+                            <img src="assets/images/project-nbsc-network.svg" alt="Dark luxury VLAN routing mesh and wireless arcs illustration for NBSC Network Design" loading="lazy">
+                        </div>
+                        <h3 class="bento-title">NBSC Network Design</h3>
+                        <p class="bento-body">Configured a campus network architecture featuring VLAN segmentation, DHCP IP allocation, routing, and wireless connectivity.</p>
+                        <div class="chip-row">
+                            <span class="chip">Cisco Packet Tracer</span>
+                            <span class="chip">VLANs</span>
+                            <span class="chip">DHCP</span>
+                            <span class="chip">Routing</span>
+                        </div>
+                        <div class="project-link-row">
+                            <a href="project-details/nbsc-network.html" class="inline-link"><span>✦</span> Read Case Study &rarr;</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Numbered Process Steps -->
+        <section id="process" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="label-uc">03 / Methodology</span>
+                    <div class="section-heading-row">
+                        <h2 class="section-title">Process</h2>
+                        <span class="script-accent section-script">From concept to verification</span>
+                    </div>
+                    <p class="section-lead">How projects move from requirements and system documentation through interface engineering, testing, and data validation.</p>
+                </div>
+
+                <div class="process-grid">
+                    <article class="process-step">
+                        <div class="bento-media">
+                            <img src="assets/images/process-01.jpg" alt="Isometric champagne-gold system blueprint and database nodes illustration for System and Data Flow" loading="lazy">
+                        </div>
+                        <span class="process-num">01</span>
+                        <span class="label-uc">Discover &amp; Map</span>
+                        <h3 class="process-title">System &amp; Data Flow</h3>
+                        <p class="process-desc">Define user roles, hardware touchpoints, and database schemas in MySQL, PostgreSQL, PostGIS, or Supabase before writing code.</p>
+                    </article>
+
+                    <article class="process-step">
+                        <div class="bento-media">
+                            <img src="assets/images/process-02.jpg" alt="Golden-ratio wireframe grid and layered UI panels illustration for Interface Architecture" loading="lazy">
+                        </div>
+                        <span class="process-num">02</span>
+                        <span class="label-uc">Design &amp; Prototype</span>
+                        <h3 class="process-title">Interface Architecture</h3>
+                        <p class="process-desc">Shape accessible, mobile-first layouts and component hierarchies in Figma with clear visual contrast and responsive breakpoints.</p>
+                    </article>
+
+                    <article class="process-step">
+                        <div class="bento-media">
+                            <img src="assets/images/process-03.svg" alt="Interlocking layered frontend, API, and hardware modules illustration for Full-Stack Execution" loading="lazy">
+                        </div>
+                        <span class="process-num">03</span>
+                        <span class="label-uc">Build &amp; Integrate</span>
+                        <h3 class="process-title">Full-Stack Execution</h3>
+                        <p class="process-desc">Implement components in React, TypeScript, Next.js, or PHP alongside OSRM routing, OCR extraction, and ESP32/Raspberry Pi telemetry.</p>
+                    </article>
+
+                    <article class="process-step">
+                        <div class="bento-media">
+                            <img src="assets/images/process-04.jpg" alt="Precision optical reticle, balanced waveform, and verification checkmark seal illustration for QA and Data Integrity" loading="lazy">
+                        </div>
+                        <span class="process-num">04</span>
+                        <span class="label-uc">Test &amp; Validate</span>
+                        <h3 class="process-title">QA &amp; Data Integrity</h3>
+                        <p class="process-desc">Verify functional flows, cross-device responsiveness, sensor alert accuracy, and document defects with reproducible test cases.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Row -->
+        <section id="testimonials" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="label-uc">04 / Endorsements</span>
+                    <div class="section-heading-row">
+                        <h2 class="section-title">Collaborator Notes</h2>
+                        <span class="script-accent section-script">Voices from the field</span>
+                    </div>
+                    <p class="section-lead">Notes from co-researchers.</p>
+                </div>
+
+                <div class="testimonials-row">
+                    <article class="testimonial-card">
+                        <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+                        <p class="testimonial-quote">
+                            Delivered responsive driver routing and QR ticketing views, clear bug reports, and solid fare-data analysis.
+                        </p>
+                        <div class="testimonial-meta">
+                            <span class="testimonial-author">Co-Researcher · CommutAI</span>
+                            <span class="label-uc">OMANFORTSCO</span>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-card">
+                        <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+                        <p class="testimonial-quote">
+                            Turns complex IoT and OCR requirements into clean interfaces backed by thorough system documentation.
+                        </p>
+                        <div class="testimonial-meta">
+                            <span class="testimonial-author">Co-Researcher · IoT &amp; Simulation</span>
+                            <span class="label-uc">AquaVision · BreatheSafe</span>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-card">
+                        <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+                        <p class="testimonial-quote">
+                            Fast on UI fixes and thorough in testing—from PostGIS maps and booking flows to ESP32 alert triggers.
+                        </p>
+                        <div class="testimonial-meta">
+                            <span class="testimonial-author">Co-Researcher · Exchange &amp; Booking</span>
+                            <span class="label-uc">Sagip-Ani · MFsuites</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Credentials Bento (Education + Trainings & Seminars) -->
+        <section id="credentials" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="label-uc">05 / Background</span>
+                    <div class="section-heading-row">
+                        <h2 class="section-title">Credentials</h2>
+                        <span class="script-accent section-script">Education &amp; seminars</span>
+                    </div>
+                </div>
+
+                <div class="bento-grid bento-grid-3">
+                    <article class="bento-cell bento-cell-burgundy">
+                        <span class="label-uc">Academic Degree</span>
+                        <div>
+                            <h3 class="bento-title">Bachelor of Science in Information Technology</h3>
+                            <p class="bento-body" style="margin-top: 10px;">Northern Bukidnon State College<br>Manolo Fortich, Bukidnon</p>
+                        </div>
+                        <span class="label-uc">2023 – Present</span>
+                    </article>
+
+                    <article class="bento-cell bento-span-2">
+                        <div class="bento-top">
+                            <span class="label-uc">Trainings &amp; Seminars</span>
+                            <span class="label-uc">2025 – 2026</span>
+                        </div>
+                        <ul id="training-list" class="training-list">
+                            <li class="training-row">
+                                <div class="training-main">
+                                    <button type="button" class="cert-thumb-btn" data-cert-src="assets/certificates/16.jpg" data-cert-title="Information Session on Data Driven Governance — Oct 26, 2026" aria-label="View Data Driven Governance certificate">
+                                        <img src="assets/certificates/16.jpg" alt="Certificate for Information Session on Data Driven Governance" loading="lazy">
+                                    </button>
+                                    <div class="training-info">
+                                        <span class="training-title">Information Session on Data Driven Governance</span>
+                                        <span class="training-org">DICT Region VI · ILCDB · Online (Zoom)</span>
+                                    </div>
                                 </div>
-                                <ul class="nav-menu">
-                                    <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
-                                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
-                                    <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
-                                    <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
-                                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
-                                </ul>
-                                <div class="hamburger">
-                                    <span class="bar"></span>
-                                    <span class="bar"></span>
-                                    <span class="bar"></span>
+                                <div class="training-actions">
+                                    <span class="label-uc">Oct 2026</span>
+                                    <button type="button" class="pill-btn pill-btn-outline" style="padding: 6px 12px; font-size: 0.65rem;" data-cert-src="assets/certificates/16.jpg" data-cert-title="Information Session on Data Driven Governance — Oct 26, 2026">
+                                        <span class="star-icon" aria-hidden="true">✦</span><span>View</span>
+                                    </button>
+                                </div>
+                            </li>
+
+                            <li class="training-row">
+                                <div class="training-main">
+                                    <button type="button" class="cert-thumb-btn" data-cert-src="assets/certificates/13.jpg" data-cert-title="Cybersecurity Program Foundations — Oct 24, 2026" aria-label="View Cybersecurity Program Foundations certificate">
+                                        <img src="assets/certificates/13.jpg" alt="Certificate for Cybersecurity Program Foundations" loading="lazy">
+                                    </button>
+                                    <div class="training-info">
+                                        <span class="training-title">Cybersecurity Program Foundations</span>
+                                        <span class="training-org">ManilaJobs Academy · Erik Lacson (LeanSecurity)</span>
+                                    </div>
+                                </div>
+                                <div class="training-actions">
+                                    <span class="label-uc">Oct 2026</span>
+                                    <button type="button" class="pill-btn pill-btn-outline" style="padding: 6px 12px; font-size: 0.65rem;" data-cert-src="assets/certificates/13.jpg" data-cert-title="Cybersecurity Program Foundations — Oct 24, 2026">
+                                        <span class="star-icon" aria-hidden="true">✦</span><span>View</span>
+                                    </button>
+                                </div>
+                            </li>
+
+                            <li class="training-row">
+                                <div class="training-main">
+                                    <button type="button" class="cert-thumb-btn" data-cert-src="assets/certificates/15.jpg" data-cert-title="Philippine Startup Challenge – Northern Mindanao Regional Pitching Competition — Oct 22, 2026" aria-label="View Philippine Startup Challenge DICT X certificate">
+                                        <img src="assets/certificates/15.jpg" alt="Certificate for Philippine Startup Challenge Northern Mindanao Regional Pitching Competition" loading="lazy">
+                                    </button>
+                                    <div class="training-info">
+                                        <span class="training-title">Philippine Startup Challenge – Northern Mindanao Regional Pitching Competition</span>
+                                        <span class="training-org">ICT Industry Development Bureau (IIDB) · DICT Region X · Bukidnon State College</span>
+                                    </div>
+                                </div>
+                                <div class="training-actions">
+                                    <span class="label-uc">Oct 2026</span>
+                                    <button type="button" class="pill-btn pill-btn-outline" style="padding: 6px 12px; font-size: 0.65rem;" data-cert-src="assets/certificates/15.jpg" data-cert-title="Philippine Startup Challenge – Northern Mindanao Regional Pitching Competition — Oct 22, 2026">
+                                        <span class="star-icon" aria-hidden="true">✦</span><span>View</span>
+                                    </button>
+                                </div>
+                            </li>
+
+                            <li class="training-row">
+                                <div class="training-main">
+                                    <button type="button" class="cert-thumb-btn" data-cert-src="assets/certificates/12.jpg" data-cert-title="Copilot Chat Basic — Oct 10, 2026" aria-label="View Copilot Chat Basic certificate">
+                                        <img src="assets/certificates/12.jpg" alt="Certificate for Copilot Chat Basic" loading="lazy">
+                                    </button>
+                                    <div class="training-info">
+                                        <span class="training-title">Copilot Chat Basic</span>
+                                        <span class="training-org">ManilaJobs Academy · Maika Pacheco</span>
+                                    </div>
+                                </div>
+                                <div class="training-actions">
+                                    <span class="label-uc">Oct 2026</span>
+                                    <button type="button" class="pill-btn pill-btn-outline" style="padding: 6px 12px; font-size: 0.65rem;" data-cert-src="assets/certificates/12.jpg" data-cert-title="Copilot Chat Basic — Oct 10, 2026">
+                                        <span class="star-icon" aria-hidden="true">✦</span><span>View</span>
+                                    </button>
+                                </div>
+                            </li>
+
+                            <li class="training-row">
+                                <div class="training-main">
+                                    <button type="button" class="cert-thumb-btn" data-cert-src="assets/certificates/11.jpg" data-cert-title="Startup 101 / NextGen Agri Hackathon (CutiePie - SagipAni) — Sep 25, 2026" aria-label="View Startup 101 UPLB Laguna recognition certificate">
+                                        <img src="assets/certificates/11.jpg" alt="Certificate of Recognition at UPLB Los Baños for CutiePie SagipAni" loading="lazy">
+                                    </button>
+                                    <div class="training-info">
+                                        <span class="training-title">Startup 101: Philippine Startup Ecosystem (Top 10 Finalist · CutiePie - SagipAni)</span>
+                                        <span class="training-org">UPLB Technology Transfer &amp; Business Development Office · Los Baños</span>
+                                    </div>
+                                </div>
+                                <div class="training-actions">
+                                    <span class="label-uc">Sep 2026</span>
+                                    <button type="button" class="pill-btn pill-btn-outline" style="padding: 6px 12px; font-size: 0.65rem;" data-cert-src="assets/certificates/11.jpg" data-cert-title="Startup 101 / NextGen Agri Hackathon (CutiePie - SagipAni) — Sep 25, 2026">
+                                        <span class="star-icon" aria-hidden="true">✦</span><span>View</span>
+                                    </button>
+                                </div>
+                            </li>
+
+                            <li class="training-row">
+                                <div class="training-main">
+                                    <button type="button" class="cert-thumb-btn" data-cert-src="assets/certificates/14.jpg" data-cert-title="DevFest 2026 Buildathon Roadshow: Bukidnon Stop" aria-label="View DevFest 2026 certificate">
+                                        <img src="assets/certificates/14.jpg" alt="Certificate for DevFest 2026 Buildathon Roadshow Bukidnon Stop" loading="lazy">
+                                    </button>
+                                    <div class="training-info">
+                                        <span class="training-title">DevFest 2026 Buildathon Roadshow: Bukidnon Stop</span>
+                                        <span class="training-org">Google Developer Group (GDG) Cagayan de Oro · NBSC</span>
+                                    </div>
+                                </div>
+                                <div class="training-actions">
+                                    <span class="label-uc">Jul 2026</span>
+                                    <button type="button" class="pill-btn pill-btn-outline" style="padding: 6px 12px; font-size: 0.65rem;" data-cert-src="assets/certificates/14.jpg" data-cert-title="DevFest 2026 Buildathon Roadshow: Bukidnon Stop">
+                                        <span class="star-icon" aria-hidden="true">✦</span><span>View</span>
+                                    </button>
+                                </div>
+                            </li>
+
+                            <li class="training-row">
+                                <div class="training-main">
+                                    <button type="button" class="cert-thumb-btn" data-cert-src="assets/certificates/10.jpg" data-cert-title="Startup 101: Understanding Startups and the Philippine Startup Ecosystem — Jul 16, 2026" aria-label="View Startup 101 webinar certificate">
+                                        <img src="assets/certificates/10.jpg" alt="Certificate for Startup 101 Understanding Startups webinar" loading="lazy">
+                                    </button>
+                                    <div class="training-info">
+                                        <span class="training-title">Startup 101: Understanding Startups &amp; the Philippine Startup Ecosystem</span>
+                                        <span class="training-org">UPLB Technology Transfer &amp; Business Development Office · Online</span>
+                                    </div>
+                                </div>
+                                <div class="training-actions">
+                                    <span class="label-uc">Jul 2026</span>
+                                    <button type="button" class="pill-btn pill-btn-outline" style="padding: 6px 12px; font-size: 0.65rem;" data-cert-src="assets/certificates/10.jpg" data-cert-title="Startup 101: Understanding Startups and the Philippine Startup Ecosystem — Jul 16, 2026">
+                                        <span class="star-icon" aria-hidden="true">✦</span><span>View</span>
+                                    </button>
+                                </div>
+                            </li>
+
+                            <li class="training-row">
+                                <div class="training-main">
+                                    <button type="button" class="cert-thumb-btn" data-cert-src="assets/certificates/9.jpg" data-cert-title="AI Hackathon Workshop 2: Technical Architecture &amp; Data Ethics — Jul 7, 2026" aria-label="View AI Hackathon Workshop 2 certificate">
+                                        <img src="assets/certificates/9.jpg" alt="Certificate for AI Hackathon Workshop 2 Technical Architecture and Data Ethics" loading="lazy">
+                                    </button>
+                                    <div class="training-info">
+                                        <span class="training-title">AI Hackathon Workshop 2: Technical Architecture &amp; Data Ethics</span>
+                                        <span class="training-org">AI FEST · DOST Western Visayas &amp; UMWAD</span>
+                                    </div>
+                                </div>
+                                <div class="training-actions">
+                                    <span class="label-uc">Jul 2026</span>
+                                    <button type="button" class="pill-btn pill-btn-outline" style="padding: 6px 12px; font-size: 0.65rem;" data-cert-src="assets/certificates/9.jpg" data-cert-title="AI Hackathon Workshop 2: Technical Architecture &amp; Data Ethics — Jul 7, 2026">
+                                        <span class="star-icon" aria-hidden="true">✦</span><span>View</span>
+                                    </button>
+                                </div>
+                            </li>
+
+                            <li class="training-row">
+                                <div class="training-main">
+                                    <button type="button" class="cert-thumb-btn" data-cert-src="assets/certificates/8.jpg" data-cert-title="AI Hackathon Workshop 1: Human-Centric AI &amp; Problem Solving — Jul 7, 2026" aria-label="View AI Hackathon Workshop 1 certificate">
+                                        <img src="assets/certificates/8.jpg" alt="Certificate for AI Hackathon Workshop 1 Human-Centric AI and Problem Solving" loading="lazy">
+                                    </button>
+                                    <div class="training-info">
+                                        <span class="training-title">AI Hackathon Workshop 1: Human-Centric AI &amp; Problem Solving</span>
+                                        <span class="training-org">AI FEST · DOST Western Visayas &amp; UMWAD</span>
+                                    </div>
+                                </div>
+                                <div class="training-actions">
+                                    <span class="label-uc">Jul 2026</span>
+                                    <button type="button" class="pill-btn pill-btn-outline" style="padding: 6px 12px; font-size: 0.65rem;" data-cert-src="assets/certificates/8.jpg" data-cert-title="AI Hackathon Workshop 1: Human-Centric AI &amp; Problem Solving — Jul 7, 2026">
+                                        <span class="star-icon" aria-hidden="true">✦</span><span>View</span>
+                                    </button>
+                                </div>
+                            </li>
+
+                            <li class="training-row">
+                                <div class="training-main">
+                                    <button type="button" class="cert-thumb-btn" data-cert-src="assets/certificates/7.jpg" data-cert-title="IntelliNext 2026: From Principles to Progress in AI — Mar 27, 2026" aria-label="View IntelliNext 2026 certificate">
+                                        <img src="assets/certificates/7.jpg" alt="Certificate for IntelliNext 2026 Artificial Intelligence seminar" loading="lazy">
+                                    </button>
+                                    <div class="training-info">
+                                        <span class="training-title">IntelliNext 2026: From Principles to Progress in Artificial Intelligence</span>
+                                        <span class="training-org">AI 296 Graduate Seminar · University of the Philippines</span>
+                                    </div>
+                                </div>
+                                <div class="training-actions">
+                                    <span class="label-uc">Mar 2026</span>
+                                    <button type="button" class="pill-btn pill-btn-outline" style="padding: 6px 12px; font-size: 0.65rem;" data-cert-src="assets/certificates/7.jpg" data-cert-title="IntelliNext 2026: From Principles to Progress in AI — Mar 27, 2026">
+                                        <span class="star-icon" aria-hidden="true">✦</span><span>View</span>
+                                    </button>
+                                </div>
+                            </li>
+
+                            <li class="training-row">
+                                <div class="training-main">
+                                    <button type="button" class="cert-thumb-btn" data-cert-src="assets/certificates/5.jpg" data-cert-title="Information Session on ICT Project Management — Nov 3, 2025" aria-label="View ICT Project Management certificate">
+                                        <img src="assets/certificates/5.jpg" alt="Certificate for Information Session on ICT Project Management" loading="lazy">
+                                    </button>
+                                    <div class="training-info">
+                                        <span class="training-title">Information Session on ICT Project Management</span>
+                                        <span class="training-org">DICT Caraga Region · ILCDB</span>
+                                    </div>
+                                </div>
+                                <div class="training-actions">
+                                    <span class="label-uc">Nov 2025</span>
+                                    <button type="button" class="pill-btn pill-btn-outline" style="padding: 6px 12px; font-size: 0.65rem;" data-cert-src="assets/certificates/5.jpg" data-cert-title="Information Session on ICT Project Management — Nov 3, 2025">
+                                        <span class="star-icon" aria-hidden="true">✦</span><span>View</span>
+                                    </button>
+                                </div>
+                            </li>
+
+                            <li class="training-row">
+                                <div class="training-main">
+                                    <button type="button" class="cert-thumb-btn" data-cert-src="assets/certificates/4.jpg" data-cert-title="Cyber Hygiene Training under the APAC Cybersecurity Fund — Oct 16–17, 2025" aria-label="View Cyber Hygiene Training certificate">
+                                        <img src="assets/certificates/4.jpg" alt="Certificate for Cyber Hygiene Training under APAC Cybersecurity Fund" loading="lazy">
+                                    </button>
+                                    <div class="training-info">
+                                        <span class="training-title">Cyber Hygiene Training, APAC Cybersecurity Fund</span>
+                                        <span class="training-org">PCCI HRDF &amp; The Asia Foundation · NBSC</span>
+                                    </div>
+                                </div>
+                                <div class="training-actions">
+                                    <span class="label-uc">Oct 2025</span>
+                                    <button type="button" class="pill-btn pill-btn-outline" style="padding: 6px 12px; font-size: 0.65rem;" data-cert-src="assets/certificates/4.jpg" data-cert-title="Cyber Hygiene Training under the APAC Cybersecurity Fund — Oct 16–17, 2025">
+                                        <span class="star-icon" aria-hidden="true">✦</span><span>View</span>
+                                    </button>
+                                </div>
+                            </li>
+
+                            <li class="training-row">
+                                <div class="training-main">
+                                    <button type="button" class="cert-thumb-btn" data-cert-src="assets/certificates/3.jpg" data-cert-title="Information Session on Software Development and Design Thinking — Sep 29, 2025" aria-label="View Software Development and Design Thinking certificate">
+                                        <img src="assets/certificates/3.jpg" alt="Certificate for Software Development and Design Thinking" loading="lazy">
+                                    </button>
+                                    <div class="training-info">
+                                        <span class="training-title">Software Development and Design Thinking</span>
+                                        <span class="training-org">DICT Region X · ILCDB</span>
+                                    </div>
+                                </div>
+                                <div class="training-actions">
+                                    <span class="label-uc">Sep 2025</span>
+                                    <button type="button" class="pill-btn pill-btn-outline" style="padding: 6px 12px; font-size: 0.65rem;" data-cert-src="assets/certificates/3.jpg" data-cert-title="Information Session on Software Development and Design Thinking — Sep 29, 2025">
+                                        <span class="star-icon" aria-hidden="true">✦</span><span>View</span>
+                                    </button>
+                                </div>
+                            </li>
+
+                            <li class="training-row">
+                                <div class="training-main">
+                                    <button type="button" class="cert-thumb-btn" data-cert-src="assets/certificates/2.jpg" data-cert-title="AiDEas FormTech: AI for Developing Ethical and Applicable Solutions — Sep 23–24, 2025" aria-label="View AiDEas FormTech certificate">
+                                        <img src="assets/certificates/2.jpg" alt="Certificate for AiDEas FormTech AI for Developing Ethical and Applicable Solutions" loading="lazy">
+                                    </button>
+                                    <div class="training-info">
+                                        <span class="training-title">AiDEas FormTech: AI for Developing Ethical and Applicable Solutions</span>
+                                        <span class="training-org">DICT Region X · AAP · Cagayan de Oro City</span>
+                                    </div>
+                                </div>
+                                <div class="training-actions">
+                                    <span class="label-uc">Sep 2025</span>
+                                    <button type="button" class="pill-btn pill-btn-outline" style="padding: 6px 12px; font-size: 0.65rem;" data-cert-src="assets/certificates/2.jpg" data-cert-title="AiDEas FormTech: AI for Developing Ethical and Applicable Solutions — Sep 23–24, 2025">
+                                        <span class="star-icon" aria-hidden="true">✦</span><span>View</span>
+                                    </button>
+                                </div>
+                            </li>
+                        </ul>
+
+                        <nav id="training-pagination" class="training-pagination" aria-label="Trainings and seminars pagination">
+                            <span id="training-page-info" class="label-uc">Showing 1–5 of 14</span>
+                            <div id="training-page-controls" class="pagination-controls"></div>
+                        </nav>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Role Resumes -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="label-uc">06 / Inquiries</span>
+                    <div class="section-heading-row">
+                        <h2 class="section-title">Get in Touch</h2>
+                        <span class="script-accent section-script">Let us collaborate</span>
+                    </div>
+                </div>
+
+                <div class="bento-grid">
+                    <div class="bento-cell">
+                        <span class="label-uc">Direct Details</span>
+                        <div>
+                            <div class="contact-item">
+                                <div>
+                                    <div class="label-uc">Email</div>
+                                    <a href="mailto:lopezkristine749@gmail.com" class="contact-val">lopezkristine749@gmail.com</a>
+                                </div>
+                                <button type="button" class="pill-btn pill-btn-outline" style="padding: 7px 14px; font-size: 0.68rem;" data-copy="lopezkristine749@gmail.com">
+                                    <span class="star-icon" aria-hidden="true">✦</span>
+                                    <span>Copy</span>
+                                </button>
+                            </div>
+                            <div class="contact-item">
+                                <div>
+                                    <div class="label-uc">Phone</div>
+                                    <a href="tel:+639108945427" class="contact-val">+639108945427</a>
+                                </div>
+                                <button type="button" class="pill-btn pill-btn-outline" style="padding: 7px 14px; font-size: 0.68rem;" data-copy="+639108945427">
+                                    <span class="star-icon" aria-hidden="true">✦</span>
+                                    <span>Copy</span>
+                                </button>
+                            </div>
+                            <div class="contact-item">
+                                <div>
+                                    <div class="label-uc">Address</div>
+                                    <span class="contact-val">Zone 4 San Miguel, Manolo Fortich, Bukidnon, Philippines</span>
                                 </div>
                             </div>
-                        </nav>
-                    `;
-                });
-        });
-    </script>
+                        </div>
+                    </div>
+
+                    <div class="bento-cell bento-cell-burgundy">
+                        <span class="label-uc">Role-Specific Resumes</span>
+                        <div>
+                            <h3 class="bento-title">Download Tailored Resume</h3>
+                            <p class="bento-body" style="margin-top: 8px;">Select the CV (.pdf) aligned to your hiring track or download the general CV for opportunities across development, QA testing, data analysis, and UI design.</p>
+                        </div>
+                        <div class="resume-grid">
+                            <a href="assets/resume/Kristine_Lopez_CV_Frontend_Developer.pdf" download="Kristine_Lopez_CV_Frontend_Developer.pdf" class="pill-btn pill-btn-primary" data-resume-name="Frontend Developer CV (PDF)">
+                                <span class="star-icon" aria-hidden="true">✦</span>
+                                <span>Developer (.pdf)</span>
+                            </a>
+                            <a href="assets/resume/Kristine_Lopez_CV_QA_Tester.pdf" download="Kristine_Lopez_CV_QA_Tester.pdf" class="pill-btn pill-btn-outline" data-resume-name="QA Tester CV (PDF)">
+                                <span class="star-icon" aria-hidden="true">✦</span>
+                                <span>QA Tester (.pdf)</span>
+                            </a>
+                            <a href="assets/resume/Kristine_Lopez_CV_Data_Analyst.pdf" download="Kristine_Lopez_CV_Data_Analyst.pdf" class="pill-btn pill-btn-outline" data-resume-name="Data Analyst CV (PDF)">
+                                <span class="star-icon" aria-hidden="true">✦</span>
+                                <span>Data Analyst (.pdf)</span>
+                            </a>
+                            <a href="assets/resume/Kristine_Lopez_CV_General.pdf" download="Kristine_Lopez_CV_General.pdf" class="pill-btn pill-btn-outline" data-resume-name="General CV (PDF)">
+                                <span class="star-icon" aria-hidden="true">✦</span>
+                                <span>General CV (.pdf)</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span class="label-uc">Kristine L. Lopez · Northern Bukidnon State College</span>
+            <span class="label-uc">Manolo Fortich, Bukidnon, Philippines</span>
+        </div>
+    </footer>
+
+    <div id="cert-modal" class="cert-modal" role="dialog" aria-modal="true" aria-labelledby="cert-modal-title" hidden>
+        <div class="cert-modal-dialog">
+            <div class="cert-modal-head">
+                <span id="cert-modal-title" class="label-uc">Certificate Preview</span>
+                <button id="cert-modal-close" type="button" class="pill-btn pill-btn-outline" style="padding: 6px 14px; font-size: 0.68rem;">
+                    <span class="star-icon" aria-hidden="true">✦</span>
+                    <span>Close</span>
+                </button>
+            </div>
+            <div class="cert-modal-img-wrap">
+                <img id="cert-modal-img" src="" alt="">
+            </div>
+        </div>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
 </body>
-</html> 
+</html>

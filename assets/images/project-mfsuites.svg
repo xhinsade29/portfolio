@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <radialGradient id="bgm" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#3a0c18"/>
+      <stop offset="60%" stop-color="#13070a"/>
+      <stop offset="100%" stop-color="#090506"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bgm)"/>
+  <!-- Architectural Archway & Reservation Calendar Cards -->
+  <path d="M270 365 V185 A130 130 0 0 1 530 185 V365" stroke="#f2e2c4" stroke-width="1.6" fill="rgba(22,10,13,0.75)"/>
+  <path d="M310 365 V195 A90 90 0 0 1 490 195 V365" stroke="rgba(242,226,196,0.38)" stroke-width="1.1"/>
+  <rect x="338" y="215" width="124" height="86" rx="4" stroke="rgba(242,226,196,0.5)" stroke-width="1.2" fill="rgba(43,9,18,0.6)"/>
+  <line x1="338" y1="242" x2="462" y2="242" stroke="rgba(242,226,196,0.45)" stroke-width="1"/>
+  <line x1="380" y1="242" x2="380" y2="301" stroke="rgba(242,226,196,0.22)" stroke-width="1"/>
+  <line x1="420" y1="242" x2="420" y2="301" stroke="rgba(242,226,196,0.22)" stroke-width="1"/>
+  <circle cx="400" cy="145" r="5" fill="#faf0dc"/>
+  <line x1="150" y1="365" x2="650" y2="365" stroke="rgba(242,226,196,0.45)" stroke-width="1.2"/>
+</svg>

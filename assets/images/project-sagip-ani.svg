@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <radialGradient id="bgs" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#360b16"/>
+      <stop offset="60%" stop-color="#12070a"/>
+      <stop offset="100%" stop-color="#090506"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bgs)"/>
+  <!-- PostGIS Coordinate Rings -->
+  <circle cx="400" cy="225" r="155" stroke="rgba(242,226,196,0.16)" stroke-width="1"/>
+  <circle cx="400" cy="225" r="105" stroke="rgba(242,226,196,0.32)" stroke-width="1.1"/>
+  <path d="M160 225 H640 M400 50 V400" stroke="rgba(242,226,196,0.12)" stroke-width="1"/>
+  <!-- Exchange Arcs & Botanical Leaf Linework -->
+  <path d="M235 280 C295 140, 505 140, 565 280" stroke="#f2e2c4" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <path d="M400 305 C365 255, 365 180, 400 135 C435 180, 435 255, 400 305 Z" fill="rgba(43,9,18,0.75)" stroke="#faf0dc" stroke-width="1.5"/>
+  <line x1="400" y1="145" x2="400" y2="320" stroke="#f2e2c4" stroke-width="1.2"/>
+  <circle cx="235" cy="280" r="6" fill="#f2e2c4"/>
+  <circle cx="565" cy="280" r="6" fill="#f2e2c4"/>
+</svg>

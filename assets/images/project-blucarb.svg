@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <radialGradient id="bgbc" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#350b16"/>
+      <stop offset="60%" stop-color="#11070a"/>
+      <stop offset="100%" stop-color="#090506"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bgbc)"/>
+  <!-- Blue Carbon Coastal Wave + Verification Orbit -->
+  <circle cx="400" cy="215" r="115" stroke="rgba(242,226,196,0.35)" stroke-width="1.3"/>
+  <circle cx="400" cy="215" r="155" stroke="rgba(242,226,196,0.14)" stroke-width="1" stroke-dasharray="6 5"/>
+  <path d="M180 265 Q290 215 400 265 T620 265" stroke="#f2e2c4" stroke-width="1.6"/>
+  <path d="M210 295 Q305 255 400 295 T590 295" stroke="rgba(242,226,196,0.45)" stroke-width="1.1"/>
+  <path d="M400 130 C372 170, 372 210, 400 238 C428 210, 428 170, 400 130 Z" fill="rgba(43,9,18,0.8)" stroke="#faf0dc" stroke-width="1.4"/>
+  <circle cx="285" cy="215" r="4" fill="#f2e2c4"/>
+  <circle cx="515" cy="215" r="4" fill="#f2e2c4"/>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <radialGradient id="bgc" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#3b0c18"/>
+      <stop offset="60%" stop-color="#13070a"/>
+      <stop offset="100%" stop-color="#090506"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bgc)"/>
+  <g stroke="rgba(242,226,196,0.09)" stroke-width="1">
+    <path d="M0 120 H800 M0 225 H800 M0 330 H800 M200 0 V450 M400 0 V450 M600 0 V450"/>
+  </g>
+  <!-- OSRM Route Spline & Transit Nodes -->
+  <path d="M85 335 C190 330, 210 155, 345 170 C475 185, 495 295, 620 140 C665 85, 710 105, 735 120" stroke="#f2e2c4" stroke-width="2.2"/>
+  <path d="M120 135 C240 120, 310 285, 460 270 C570 258, 610 215, 715 265" stroke="rgba(242,226,196,0.32)" stroke-width="1.2" stroke-dasharray="5 5"/>
+  <!-- GPS Ping Concentric Rings -->
+  <circle cx="345" cy="170" r="46" stroke="rgba(242,226,196,0.22)" stroke-width="1"/>
+  <circle cx="345" cy="170" r="24" stroke="rgba(242,226,196,0.5)" stroke-width="1.2"/>
+  <circle cx="345" cy="170" r="6" fill="#faf0dc"/>
+  <circle cx="620" cy="140" r="6" fill="#f2e2c4"/>
+  <circle cx="85" cy="335" r="5" fill="#f2e2c4"/>
+  <!-- Minimalist QR Frame Motif -->
+  <g transform="translate(595 275)" stroke="rgba(242,226,196,0.58)" stroke-width="1.3">
+    <rect x="0" y="0" width="90" height="90" rx="6" fill="rgba(18,8,11,0.7)"/>
+    <rect x="12" y="12" width="22" height="22"/><rect x="56" y="12" width="22" height="22"/>
+    <rect x="12" y="56" width="22" height="22"/>
+    <rect x="44" y="44" width="12" height="12" fill="rgba(242,226,196,0.65)" stroke="none"/>
+    <rect x="64" y="64" width="14" height="14" fill="rgba(242,226,196,0.45)" stroke="none"/>
+  </g>
+</svg>

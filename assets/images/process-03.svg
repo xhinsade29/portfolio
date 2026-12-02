@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <radialGradient id="bg3" cx="55%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#3a0d18"/>
+      <stop offset="55%" stop-color="#14070a"/>
+      <stop offset="100%" stop-color="#090506"/>
+    </radialGradient>
+    <linearGradient id="gold3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#faf0dc"/>
+      <stop offset="100%" stop-color="#c9ad82"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg3)"/>
+  <g stroke="rgba(242,226,196,0.08)" stroke-width="1">
+    <line x1="0" y1="90" x2="800" y2="90"/><line x1="0" y1="180" x2="800" y2="180"/>
+    <line x1="0" y1="270" x2="800" y2="270"/><line x1="0" y1="360" x2="800" y2="360"/>
+    <line x1="160" y1="0" x2="160" y2="450"/><line x1="320" y1="0" x2="320" y2="450"/>
+    <line x1="480" y1="0" x2="480" y2="450"/><line x1="640" y1="0" x2="640" y2="450"/>
+  </g>
+  <!-- Interlocking Frontend / API / Hardware Modules -->
+  <polygon points="240,160 400,95 560,160 400,225" fill="rgba(43,9,18,0.65)" stroke="url(#gold3)" stroke-width="1.4"/>
+  <polygon points="240,225 400,160 560,225 400,290" fill="rgba(18,8,11,0.75)" stroke="rgba(242,226,196,0.55)" stroke-width="1.2"/>
+  <polygon points="240,290 400,225 560,290 400,355" fill="rgba(9,5,6,0.85)" stroke="rgba(242,226,196,0.38)" stroke-width="1.1"/>
+  <path d="M400 95 V355 M240 160 V290 M560 160 V290" stroke="rgba(242,226,196,0.28)" stroke-width="1" stroke-dasharray="4 4"/>
+  <path d="M110 225 H225 M575 225 H690" stroke="url(#gold3)" stroke-width="1.3"/>
+  <circle cx="110" cy="225" r="5" fill="#f2e2c4"/>
+  <circle cx="690" cy="225" r="5" fill="#f2e2c4"/>
+  <circle cx="400" cy="160" r="6" fill="#faf0dc"/>
+  <circle cx="400" cy="225" r="5" fill="#f2e2c4"/>
+  <circle cx="400" cy="290" r="4" fill="#d7c7b4"/>
+</svg>
